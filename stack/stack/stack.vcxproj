@@ -124,6 +124,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="Calc.h" />
+    <ClInclude Include="DFA.h" />
     <ClInclude Include="Postfix.h" />
     <ClInclude Include="stack.h" />
   </ItemGroup>

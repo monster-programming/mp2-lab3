@@ -1,46 +1,6 @@
 #include "Postfix.h"
 #include "stack.h"
-
-
-enum State {
-    START,
-    IN_NUMBER,
-    AFTER_NUMBER,
-    AFTER_OP,
-    ERR
-};
-
-enum CharClass {
-    DIGIT,
-    OP_PLUS,
-    OP_MINUS,
-    OP_MULDIV,
-    OP_POW,
-    LPAREN,
-    RPAREN,
-    SPACE,
-    OTHER
-};
-
-bool isDigit(char c) {
-    return c >= '0' && c <= '9';
-}
-
-bool isOperator(char c) {
-    return c == '+' || c == '-' || c == '*' || c == '/' || c == '^';
-}
-
-CharClass getCharClass(char c) {
-    if (isDigit((unsigned char)c)) return DIGIT;
-    if (c == '+') return OP_PLUS;
-    if (c == '-') return OP_MINUS;
-    if (c == '*' || c == '/') return OP_MULDIV;
-    if (c == '^') return OP_POW;
-    if (c == '(') return LPAREN;
-    if (c == ')') return RPAREN;
-    if (c == ' ') return SPACE;
-    return OTHER;
-}
+#include "DFA.h"
 
 State table[5][9] = {
     { IN_NUMBER, ERR, IN_NUMBER, ERR, ERR, START, ERR, START, ERR },

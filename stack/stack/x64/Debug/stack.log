@@ -1,7 +1,2 @@
-﻿  Postfix.cpp
-D:\unn\programming\c++\unn\stack\stack\Postfix.cpp(82,30): warning C4267: аргумент: преобразование из "size_t" в "const T"; возможна потеря данных
-D:\unn\programming\c++\unn\stack\stack\Postfix.cpp(82,30): warning C4267:         with
-D:\unn\programming\c++\unn\stack\stack\Postfix.cpp(82,30): warning C4267:         [
-D:\unn\programming\c++\unn\stack\stack\Postfix.cpp(82,30): warning C4267:             T=int
-D:\unn\programming\c++\unn\stack\stack\Postfix.cpp(82,30): warning C4267:         ]
-  stack.vcxproj -> D:\unn\programming\c++\unn\stack\x64\Debug\stack.exe
+﻿  main.cpp
+  stack.vcxproj -> D:\unn\programming\c++\unn\mp2-lab3\stack\x64\Debug\stack.exe

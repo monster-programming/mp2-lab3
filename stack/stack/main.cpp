@@ -2,7 +2,7 @@
 #include "Calc.h"
 
 int main() {
-	string expr = "1 - 2 * (-3 + 4)^2";
+	string expr = "1  - 2 * (-3    + 4)^2";
 	Postfix pf;
 	Calc calc;
 	try {

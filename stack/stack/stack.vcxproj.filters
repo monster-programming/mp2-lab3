@@ -18,10 +18,13 @@
     <ClInclude Include="stack.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
-    <ClInclude Include="Postfix.h">
+    <ClInclude Include="Calc.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
-    <ClInclude Include="Calc.h">
+    <ClInclude Include="DFA.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Postfix.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
   </ItemGroup>
