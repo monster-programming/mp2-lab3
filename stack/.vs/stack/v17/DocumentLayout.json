@@ -7,32 +7,40 @@
       "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\DFA.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\DFA.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Calc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\DFA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\DFA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Lexer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Lexer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Calc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\DFA.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\DFA.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Lexer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Lexer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Postfix.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Postfix.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Calc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\Calc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7DE6467-327B-4AD4-A521-DDA06DDF5490}|stack\\stack.vcxproj|solutionrelative:stack\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,39 +58,65 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
+              "Title": "Lexer.cpp",
+              "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Lexer.cpp",
+              "RelativeDocumentMoniker": "stack\\Lexer.cpp",
+              "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Lexer.cpp",
+              "RelativeToolTip": "stack\\Lexer.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-16T20:45:58.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Lexer.h",
+              "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Lexer.h",
+              "RelativeDocumentMoniker": "stack\\Lexer.h",
+              "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Lexer.h",
+              "RelativeToolTip": "stack\\Lexer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-10T20:09:02.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "DFA.h",
               "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\DFA.h",
               "RelativeDocumentMoniker": "stack\\DFA.h",
               "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\DFA.h",
               "RelativeToolTip": "stack\\DFA.h",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBoAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCIAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-12-10T13:24:57.485Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "Calc.cpp",
               "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.cpp",
               "RelativeDocumentMoniker": "stack\\Calc.cpp",
               "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.cpp",
               "RelativeToolTip": "stack\\Calc.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-09T21:00:14.431Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "Calc.h",
               "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.h",
               "RelativeDocumentMoniker": "stack\\Calc.h",
               "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Calc.h",
               "RelativeToolTip": "stack\\Calc.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-12-09T20:57:24.434Z",
               "EditorCaption": ""
@@ -95,53 +129,53 @@
               "RelativeDocumentMoniker": "stack\\main.cpp",
               "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\main.cpp",
               "RelativeToolTip": "stack\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-09T20:55:16.322Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Postfix.cpp",
               "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Postfix.cpp",
               "RelativeDocumentMoniker": "stack\\Postfix.cpp",
               "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Postfix.cpp",
               "RelativeToolTip": "stack\\Postfix.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAqwHQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-09T19:51:14.392Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "DFA.cpp",
               "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\DFA.cpp",
               "RelativeDocumentMoniker": "stack\\DFA.cpp",
               "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\DFA.cpp",
               "RelativeToolTip": "stack\\DFA.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-12-09T19:37:33.654Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "Postfix.h",
               "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Postfix.h",
               "RelativeDocumentMoniker": "stack\\Postfix.h",
               "ToolTip": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\Postfix.h",
               "RelativeToolTip": "stack\\Postfix.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-12-09T19:35:07.341Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "stack.h",
               "DocumentMoniker": "D:\\unn\\programming\\c\u002B\u002B\\unn\\mp2-lab3\\stack\\stack\\stack.h",
               "RelativeDocumentMoniker": "stack\\stack.h",
@@ -149,8 +183,7 @@
               "RelativeToolTip": "stack\\stack.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-12-09T19:34:47.89Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-09T19:34:47.89Z"
             }
           ]
         }

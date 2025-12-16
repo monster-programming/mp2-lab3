@@ -1,16 +1,14 @@
 #pragma once
-#include <string>
+#include "Lexer.h"
 #include <vector>
 
-using namespace std;
-
 class Postfix {
+	Lexer lexer;
 
 	int checkPriority(string op);
 	bool isRightAssociative(const string& op);
-public:
 
-	void check(string& str);
-	vector<string> parse(string& str);
-	vector<string> toPostfix(vector<string>& tokens);
+	vector<string> parse(string str);
+public:
+	vector<string> toPostfix(string str);
 };

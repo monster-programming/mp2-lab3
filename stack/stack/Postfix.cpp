@@ -1,68 +1,33 @@
 #include "Postfix.h"
-#include "stack.h"
-#include "DFA.h"
-
-State table[5][9] = {
-    { IN_NUMBER, ERR, IN_NUMBER, ERR, ERR, START, ERR, START, ERR },
-
-    { IN_NUMBER, AFTER_OP, AFTER_OP, AFTER_OP, AFTER_OP , ERR, AFTER_NUMBER, IN_NUMBER, ERR },
-
-    { ERR, AFTER_OP, AFTER_OP, AFTER_OP, AFTER_OP, ERR, AFTER_NUMBER, AFTER_NUMBER, ERR},
-
-    { IN_NUMBER, ERR, ERR, ERR, ERR ,START, ERR, AFTER_OP, ERR },
-
-    { ERR, ERR, ERR, ERR, ERR , ERR, ERR, ERR, ERR }
-};
+#include "Stack.h"
 
 int Postfix::checkPriority(string op) {
     if (op == "+" || op == "-") return 1;
     if (op == "*" || op == "/") return 2;
     if (op == "^") return 3;
-	return 0;
+    return 0;
 }
 
 bool Postfix::isRightAssociative(const string& op) {
     return op == "^";
 }
 
-void Postfix::check(string& str) {
-    State state = START;
-    stack<int> paren_stack(str.size());
-
-    for (size_t i = 0; i < str.size(); i++) {
-        char c = str[i];
-        CharClass cc = getCharClass(c);
-
-        state = table[state][cc];
-
-        if (state == ERR)
-            throw - 1; 
-
-        if (cc == LPAREN) {
-            paren_stack.push(i);
-        }
-
-        else if (cc == RPAREN) {
-
-            if (paren_stack.isEmpty())
-                throw - 2; 
-
-            paren_stack.pop();
-        }
-    }
-
-    
-    if (state != AFTER_NUMBER && state != IN_NUMBER)
-        throw - 1; 
-
-    if (!paren_stack.isEmpty())
-        throw - 3;
+bool isOperator(char c) {
+    return c == '+' || c == '-' || c == '*' || c == '/' || c == '^';
 }
 
 
-vector<string> Postfix::parse(string& str) {
-	vector<string> output;
-	string number;
+vector<string> Postfix::parse(string str) {
+    try {
+        lexer.analyze(str);
+    }
+    catch (exception e) {
+        throw e;
+    }
+    vector<string> output;
+    string number;
+
+    lexer.analyze(str);
 
     for (size_t i = 0; i < str.size(); i++) {
         char c = str[i];
@@ -80,44 +45,45 @@ vector<string> Postfix::parse(string& str) {
             if (c == '-') {
                 bool unary = false;
                 if (output.empty() || output.back() == "(") unary = true;
-                
+
                 if (unary) output.push_back("0");
             }
-            
+
             output.push_back(string(1, c));
 
         }
-	}
+    }
 
     if (!number.empty())
         output.push_back(number);
 
-	return output;
+    return output;
 }
 
-vector<string> Postfix::toPostfix(vector<string>& tokens) {
+vector<string> Postfix::toPostfix(string str) {
+    vector<string> tokens = parse(str);
     vector<string> output;
-	stack<string> op_stack(tokens.size());
+    stack<string> op_stack(tokens.size());
 
     for (size_t i = 0; i < tokens.size(); i++) {
         string token = tokens[i];
-        
+
         if (isDigit(token[0])) output.push_back(token);
 
         else if (token == "(") {
-			op_stack.push(token);
+            op_stack.push(token);
         }
         else if (token == ")") {
             while (!op_stack.isEmpty() && op_stack.top() != "(") {
-				output.push_back(op_stack.pop());
+                output.push_back(op_stack.pop());
             }
 
             if (!op_stack.isEmpty() && op_stack.top() == "(") {
-				op_stack.pop();
+                op_stack.pop();
             }
         }
 
-        
+
         else if (isOperator(token[0])) {
             while (!op_stack.isEmpty() && isOperator(op_stack.top()[0])) {
                 string topOp = op_stack.top();
@@ -127,18 +93,24 @@ vector<string> Postfix::toPostfix(vector<string>& tokens) {
 
                 if (isRightAssociative(token) && topPriority > tokenPriority ||
                     (topPriority >= tokenPriority && !isRightAssociative(token))) {
-					output.push_back(op_stack.pop());
+                    output.push_back(op_stack.pop());
                 }
                 else {
                     break;
-				}
+                }
             }
-			op_stack.push(token);
+            op_stack.push(token);
         }
-	}
+    }
 
     while (!op_stack.isEmpty()) {
-		output.push_back(op_stack.pop());
+        if (op_stack.top() == "(")
+            throw exception("mismatched parentheses");
+        output.push_back(op_stack.pop());
+    }
+
+    if (output.empty()) {
+        throw exception("the expression is empty");
     }
 
     return output;

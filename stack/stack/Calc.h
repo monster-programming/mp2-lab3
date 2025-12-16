@@ -1,11 +1,9 @@
 #pragma once
-#include <string>
-#include <vector>
-
-using namespace std;
+#include "Postfix.h"
 
 class Calc {
+	Postfix pf;
 
 public:
-	double calc(vector<string> str);
+	double calc(string str);
 };
